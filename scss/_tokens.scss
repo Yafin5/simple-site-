@@ -1,0 +1,7 @@
+$navigation-gap: 30px;
+
+@mixin flex-row($gap) {
+  display: flex;
+  align-items: center;
+  gap: $gap;
+}

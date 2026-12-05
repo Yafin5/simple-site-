@@ -1,0 +1,22 @@
+@use 'tokens' as t;
+
+.header {
+  border-bottom: 1px solid var(--color-border);
+  &__inner {
+    min-height: 76px;
+    @include t.flex-row(t.$navigation-gap);
+    justify-content: space-between;
+  }
+}
+.nav {
+  @include t.flex-row(t.$navigation-gap);
+  &__link {
+    color: var(--color-muted);
+    font-size: 14px;
+    &:hover, &--active {
+      color: var(--color-accent-dark);
+    }
+  }
+}
+.menu__toggle { cursor: pointer; font-weight: 500; }
+.menu .nav { margin-block: .5rem; flex-wrap: wrap; }
